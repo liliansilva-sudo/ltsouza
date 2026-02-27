@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jazz Chord Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🎷 Jazz Chord Lab</h1>
+      <p>Gere ideias rápidas de progressões e voicings para estudar e compor.</p>
+    </header>
+
+    <section class="controls" aria-label="Controles de geração">
+      <label>
+        Tom
+        <select id="keySelect"></select>
+      </label>
+
+      <label>
+        Clima
+        <select id="moodSelect">
+          <option value="classic">Clássico (II-V-I)</option>
+          <option value="modal">Modal</option>
+          <option value="neo">Neo-soul / moderno</option>
+          <option value="blues">Jazz blues</option>
+        </select>
+      </label>
+
+      <label>
+        Extensão
+        <select id="lengthSelect">
+          <option value="4">4 acordes</option>
+          <option value="6" selected>6 acordes</option>
+          <option value="8">8 acordes</option>
+        </select>
+      </label>
+
+      <button id="generateBtn" type="button">Gerar ideia</button>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <h2>Sua progressão</h2>
+      <ol id="progressionList"></ol>
+      <p id="tips"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
