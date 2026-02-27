@@ -1,0 +1,94 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --card: #141b32;
+  --accent: #f5a524;
+  --text: #e8ecff;
+  --muted: #a6b0d4;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1d2a57, var(--bg));
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.container {
+  width: min(900px, 100%);
+  background: color-mix(in srgb, var(--card) 85%, black);
+  border: 1px solid #26305a;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgb(0 0 0 / 30%);
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+.controls {
+  margin: 1.25rem 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+select,
+button {
+  background: #0f1733;
+  border: 1px solid #31407a;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+button {
+  cursor: pointer;
+  align-self: end;
+  font-weight: 600;
+  background: linear-gradient(90deg, #d89015, var(--accent));
+  color: #1f1300;
+  border: none;
+}
+
+.results {
+  background: #0d142b;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px dashed #2b3d7d;
+}
+
+#progressionList {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+#tips {
+  margin-top: 0.75rem;
+  color: #bfd0ff;
+  font-style: italic;
+}
